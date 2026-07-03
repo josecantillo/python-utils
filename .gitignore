@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Datos (no versionar datos reales; los de examples/ son sintéticos y sí se versionan)
+*.xlsx
+*.xls
+*.parquet
+*.db
+!examples/**/*.xlsx
+
+# Salidas generadas
+excel_output/
+output/
+salida/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,6 @@
+producto;cantidad;precio_unitario;total
+Teclado mecánico;3;120000;360000
+Mouse inalámbrico;5;45000;225000
+Monitor 24 pulgadas;2;380000;760000
+Audífonos;10;60000;600000
+Webcam HD;4;95000;380000
